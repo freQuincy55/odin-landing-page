@@ -1,0 +1,141 @@
+body {
+    background-color: #1F2937;
+    font-family: Roboto;
+    color: white;
+}
+
+button {
+    border-radius: 5px;
+    background-color: #3882F6;
+    color: white;
+    font-weight: 900;
+    padding: 8px 32px;
+    border: none;
+
+}
+
+p {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300px;
+}
+
+.layout {
+    display: flex;
+    flex-direction: column;
+}
+
+.header, .footer {
+    background-color: #1F2937;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 8px;
+}
+
+.header-links {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+}
+
+.header-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container-1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 32px;
+    flex: 1;
+    gap: 50px;
+}
+
+.hero-left, .hero-right {
+    flex: 1;
+    max-width: 450px;
+    
+}
+
+.container-2 {
+    background-color: white;
+    font-size: 18px;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.section-2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-text {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 800;
+}
+
+.hero-text-2 {
+    font-size: 18px;
+    color: #E5E7EB;
+    margin: 16px 0px;   
+}
+
+.imgs {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 175px;
+    gap: 8px;
+    margin-bottom: 100px;
+}
+
+.img {
+    width: 150px;
+    height: 150px;
+    border-radius: 15px;
+    border: solid;
+    border-color: #3882F6;
+    border-width: 5px;
+}
+
+.container-3 {
+    background-color: #E5E7EB;
+    display: flex;
+    flex-direction: column;
+    padding: 75px 360px;
+}
+
+.container-4 {
+    background-color: white;
+    padding: 75px;
+}
+
+.call {
+    background-color: #3882F6;
+    color: white;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px 100px;
+    gap: 100px;
+}
+
+.call-button {
+    border: solid;
+    border-color: white;
+    border-width: 2px;
+}
+
+.footer {
+    padding: 32px;
+}
